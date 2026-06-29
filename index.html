@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daybreak Books — used paperbacks, slow mornings in Brooklyn</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz@0,18..144;1,18..144&family=Fraunces:ital,opsz,wght@0,18..144,600..700;1,18..144,600..700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--surface:#F5EFE6;--accent:#1B2A41;--ink:#1A1A1A}
+body{background:var(--surface);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;font-optical-sizing:auto;-webkit-font-smoothing:antialiased}
+.fraunces{font-family:'Fraunces',Georgia,serif;font-optical-sizing:auto}
+@keyframes fadeUp{0%{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.hero-title{animation:fadeUp .3s ease-out forwards}
+.book-stack{position:relative;width:100%;max-width:320px;height:280px;margin:0 auto;background:radial-gradient(ellipse at 50% 40%,rgba(27,42,65,.08) 0%,transparent 70%),linear-gradient(135deg,#EDE4D4,#E8DDCC 50%,#E3D8C4);border-radius:8px}
+.book-stack .b{position:absolute;left:50%;transform:translateX(-50%);border-radius:3px}
+.book-stack .b:nth-child(1){bottom:20px;width:200px;height:32px;background:#8B4513;opacity:.7}
+.book-stack .b:nth-child(2){bottom:54px;width:220px;height:28px;background:#2F4F4F;opacity:.6}
+.book-stack .b:nth-child(3){bottom:84px;width:180px;height:36px;background:#A0522D;opacity:.65}
+.book-stack .b:nth-child(4){bottom:122px;width:240px;height:24px;background:#556B2F;opacity:.5}
+.book-stack .b:nth-child(5){bottom:148px;width:190px;height:30px;background:#3B2F2F;opacity:.55}
+.book-stack .b:nth-child(6){bottom:180px;width:170px;height:34px;background:#5C4033;opacity:.5;transform:translateX(-50%)rotate(-3deg)}
+.cta-btn{display:inline-block;background:var(--accent);color:var(--surface);padding:14px 32px;font-family:'DM Sans',system-ui,sans-serif;font-size:16px;font-weight:600;border-radius:6px;text-decoration:none;letter-spacing:.3px;transition:transform .2s ease,box-shadow .2s ease,cursor .2s ease}
+.cta-btn:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(27,42,65,.25)}
+.cta-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.hdr{position:sticky;top:0;z-index:10;background:var(--surface);border-bottom:1px solid rgba(27,42,65,.06)}
+.hdr-inner{display:flex;align-items:center;justify-content:space-between;max-width:900px;margin:0 auto;padding:0 24px;height:64px}
+@media(min-width:768px){.hdr-inner{padding:0 32px}}
+.wordmark{font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:700;color:var(--accent);letter-spacing:-.3px}
+.visit-link{display:none;font-size:14px;color:var(--ink);text-decoration:none;opacity:.7;transition:opacity .15s}
+.visit-link:hover{opacity:1}
+@media(min-width:768px){.visit-link{display:inline}}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:96px 24px 80px}
+.hero-inner{max-width:680px}
+h1{font-size:clamp(36px,7vw,72px);font-weight:700;line-height:1.1;margin-bottom:20px;letter-spacing:-.5px}
+.subhead{font-size:18px;line-height:1.6;margin-bottom:36px;max-width:520px;margin-left:auto;margin-right:auto}
+.tagline{font-style:italic;font-size:14px;opacity:.7;margin-top:28px}
+.micro{font-size:12px;text-transform:uppercase;letter-spacing:.08em;opacity:.6;margin-top:16px}
+.book-area{margin-bottom:48px}
+.ftr{border-top:1px solid rgba(27,42,65,.06);padding:24px;text-align:center;font-size:13px;opacity:.6}
+</style>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="hdr-inner">
+    <span class="wordmark">Daybreak Books</span>
+    <a href="#footer" class="visit-link">Visit Us</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="book-area">
+      <div class="book-stack">
+        <div class="b"></div>
+        <div class="b"></div>
+        <div class="b"></div>
+        <div class="b"></div>
+        <div class="b"></div>
+        <div class="b"></div>
+      </div>
+      <p class="micro">Open 8am til it gets quiet.</p>
+    </div>
+
+    <div class="hero-inner">
+      <h1 class="hero-title fraunces">Daybreak Books &mdash; used paperbacks, slow mornings in Brooklyn.</h1>
+      <p class="subhead">Eight thousand books on wooden shelves, hand-priced. We buy store-credit Tuesday and Thursday. Open at 8, close whenever.</p>
+      <a href="mailto:hello@daybreakbooks.co?subject=Weekend%20Visit" class="cta-btn">Plan a Saturday visit</a>
+      <p class="tagline">We don't run a website. We run a shop.</p>
+    </div>
+  </section>
+</main>
+
+<footer id="footer" class="ftr">Daybreak Books &middot; 271 Court St, Brooklyn &middot; hello@daybreakbooks.co</footer>
+
+</body>
+</html>
